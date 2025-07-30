@@ -1,0 +1,4 @@
+.env
+setup-db.sh
+setup-db1.sh
+node_modules
